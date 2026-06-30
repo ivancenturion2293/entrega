@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "Batería Pearl Export",
+    "categoria": "Baterías",
+    "precio": 1250,
+    "imagen": "img/bateria.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Batería Tama Imperialstar",
+    "categoria": "Baterías",
+    "precio": 1450,
+    "imagen": "img/tama.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Guitarra Fender Stratocaster",
+    "categoria": "Guitarras",
+    "precio": 980,
+    "imagen": "img/guitarra.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Bajo Ibanez GSR200",
+    "categoria": "Bajos",
+    "precio": 890,
+    "imagen": "img/bajo.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Teclado Yamaha PSR-E373",
+    "categoria": "Teclados",
+    "precio": 760,
+    "imagen": "img/teclado.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Micrófono Shure SM58",
+    "categoria": "Micrófonos",
+    "precio": 320,
+    "imagen": "img/microfono.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Platillo Zildjian Crash 16",
+    "categoria": "Percusión",
+    "precio": 420,
+    "imagen": "img/platillo.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Auriculares Audio-Technica M20X",
+    "categoria": "Audio",
+    "precio": 180,
+    "imagen": "img/auriculares.jpg"
+  }
+]

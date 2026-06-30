@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DrumTech Store | Tienda de Instrumentos Musicales</title>
+
+    <meta name="description"
+        content="DrumTech Store es una tienda online de instrumentos musicales con carrito de compras.">
+
+    <meta name="keywords"
+        content="batería, guitarra, instrumentos musicales, tienda online">
+
+    <meta name="author"
+        content="Ivan Centurion">
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="styles.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+🥁 DrumTech Store
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#inicio">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#productos">Productos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#resenas">Reseñas</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contacto">Contacto</a>
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link">
+
+🛒
+
+<span
+id="contadorCarrito"
+class="badge bg-warning text-dark">
+
+0
+
+</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<header
+id="inicio"
+class="hero">
+
+<div class="container text-center">
+
+<h1>
+
+DrumTech Store
+
+</h1>
+
+<p>
+
+Todo para el músico profesional.
+
+</p>
+
+<a
+href="#productos"
+class="btn btn-warning btn-lg">
+
+Ver Productos
+
+</a>
+
+</div>
+
+</header>
+
+<!-- ================= PRODUCTOS ================= -->
+
+<section
+id="productos"
+class="container py-5">
+
+<h2 class="text-center mb-5">
+
+Nuestros Productos
+
+</h2>
+
+<div
+id="contenedorProductos"
+class="row g-4">
+
+</div>
+
+</section>
+
+<!-- ================= CARRITO ================= -->
+
+<section
+class="container py-5">
+
+<h2 class="text-center">
+
+Carrito
+
+</h2>
+
+<div id="carrito">
+
+<p class="text-center">
+
+Tu carrito está vacío.
+
+</p>
+
+</div>
+
+<div class="text-end mt-3">
+
+<h4>
+
+Total:
+$
+
+<span id="totalCompra">
+
+0
+
+</span>
+
+</h4>
+
+</div>
+
+</section>
+
+<!-- ================= VIDEO ================= -->
+
+<section class="container py-5">
+
+<h2 class="text-center">
+
+Conocé DrumTech
+
+</h2>
+
+<div class="ratio ratio-16x9">
+
+<iframe
+
+src="https://www.youtube.com/embed/FlsCjmMhFmw"
+
+title="YouTube video"
+
+allowfullscreen>
+
+</iframe>
+
+</div>
+
+</section>
+
+<!-- ================= RESEÑAS ================= -->
+
+<section
+id="resenas"
+class="container py-5">
+
+<h2 class="text-center">
+
+Opiniones
+
+</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card p-3">
+
+★★★★★
+
+<p>
+
+Excelente atención.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-3">
+
+★★★★★
+
+<p>
+
+Productos originales.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-3">
+
+★★★★★
+
+<p>
+
+Muy recomendable.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACTO ================= -->
+
+<section
+id="contacto"
+class="container py-5">
+
+<h2 class="text-center">
+
+Contacto
+
+</h2>
+
+<form
+action="https://formspree.io/f/TU_CODIGO"
+method="POST">
+
+<input
+class="form-control mb-3"
+type="text"
+placeholder="Nombre"
+required>
+
+<input
+class="form-control mb-3"
+type="email"
+placeholder="Correo"
+required>
+
+<textarea
+class="form-control mb-3"
+rows="5"
+placeholder="Mensaje"
+required>
+
+</textarea>
+
+<button
+class="btn btn-warning w-100">
+
+Enviar
+
+</button>
+
+</form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer
+class="bg-dark text-white text-center p-4">
+
+<p>
+
+© 2026 DrumTech Store
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
